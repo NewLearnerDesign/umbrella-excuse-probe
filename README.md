@@ -7,7 +7,7 @@
 Entry for the make.fun bounty of the same name: one sentence, the umbrella's
 own shameless excuse for flipping inside-out in heavy rain.
 
-Bounty: https://make.fun/bounty/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1
+Bounty: [Your Umbrella Broke in the Rain](https://make.fun/bounty/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1)
 
 ## Run
 
